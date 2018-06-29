@@ -20,8 +20,8 @@ This class just give you single callback with two parameters.
     
 
 For this class, You should add below dependencies in your App levelGradle File.
-`dependencies {
+<pre><code>dependencies {
 	// ... other dependencies here
     implementation 'com.afollestad.material-dialogs:core:0.9.6.0'
     implementation 'com.squareup.okhttp3:okhttp:3.10.0'
-}`
+}</code></pre>
